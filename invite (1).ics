@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendly//EN
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+BEGIN:VEVENT
+DTSTAMP:20260305T130830Z
+UID:calendly-1538050931
+DTSTART:20260308T043000Z
+DTEND:20260308T054500Z
+CLASS:PUBLIC
+DESCRIPTION:Event Name: Assessment | Deccan AI Experts\nEvent Description: 
+ Please use the email ID on which you received the link to this Calendly fo
+ rm.Job description : Deccan AI Experts Freelancers Job DescriptionAssessme
+ nt Pre-requisites: Click here to know more\nDate & Time: 10:00am - 11:15am
+  (India Standard Time) on Sunday\, March 8\, 2026\nLocation: https://us06w
+ eb.zoom.us/j/82082311101?pwd=ONdbmAD1Iw2SS75bU1m6WRZmAYGm92.1\n\nPhone Num
+ ber (Whatsapp): +91 99081 06426\n\nNeed to make changes to this event?\nCa
+ ncel: https://calendly.com/cancellations/feff65f8-d67f-47dc-a530-314719e0c
+ 697\nReschedule: https://calendly.com/reschedulings/feff65f8-d67f-47dc-a53
+ 0-314719e0c697\n
+LOCATION:https://us06web.zoom.us/j/82082311101?pwd=ONdbmAD1Iw2SS75bU1m6WRZm
+ AYGm92.1
+ORGANIZER;CN=Launchpad Deccan:no-reply@calendly.com
+SUMMARY:Assessment | Deccan AI Experts with Launchpad Deccan
+TRANSP:OPAQUE
+ATTENDEE:mailto:yagnavalki20@gmail.com
+END:VEVENT
+END:VCALENDAR
